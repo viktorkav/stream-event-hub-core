@@ -1,5 +1,7 @@
 # Stream Event Hub Core
 
+> Part of [ViktorKav's open AI base](https://github.com/viktorkav/ia) (in Portuguese): prompts, skills and whole projects to use as a starting point.
+
 Backend engine for ingesting Twitch, YouTube, and LivePix events and broadcasting normalized stream activity over REST and Socket.IO.
 
 This repository is a sanitized public release of a larger private streaming toolkit. It intentionally contains only the server-side logic.
@@ -99,4 +101,4 @@ Remote deployment scaffolding is provided through `deploy.sh` and `.deploy.env.e
 
 ## License
 
-ISC
+MIT. See [LICENSE](LICENSE).
